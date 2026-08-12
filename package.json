@@ -24,11 +24,11 @@
   },
   "dependencies": {
     "better-sqlite3": "12.8.0",
-    "ws": "8.20.0"
+    "ws": ">=8.21.3"
   },
   "peerDependencies": {
     "better-sqlite3": ">=11",
-    "ws": ">=8"
+    "ws": ">=8.21.3"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -73,5 +73,11 @@
   "homepage": "https://github.com/keshrath/agent-common#readme",
   "bugs": {
     "url": "https://github.com/keshrath/agent-common/issues"
+  },
+  "overrides": {
+    "ws": ">=8.21.3"
+  },
+  "resolutions": {
+    "ws": ">=8.21.3"
   }
 }
